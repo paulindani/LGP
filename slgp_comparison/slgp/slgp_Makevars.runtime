@@ -1,0 +1,3 @@
+# Used by slgp_env.sh (R_MAKEVARS_USER) for rstan's run-time Stan compilation (the dev build compiles its models at run time):
+# the env's StanHeaders need the oneTBB interface, which R CMD INSTALL gets from RcppParallel but rstan::stan_model does not.
+CXX17FLAGS += -DTBB_INTERFACE_NEW
